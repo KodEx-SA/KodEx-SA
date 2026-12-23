@@ -4,13 +4,13 @@
 <g stroke="#00e5ff" stroke-width="1.5" fill="none" opacity="0.85"><path d="M6 20V6H20"/><path d="M520 6H534V20"/><path d="M6 320V334H20"/><path d="M520 334H534V320"/></g>
 <text x="20" y="26" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="700" fill="#00e5ff" letter-spacing="2">// LANGUAGE DISTRIBUTION</text>
 <line x1="20" y1="33" x2="520" y2="33" stroke="#003d4d" stroke-width="0.8"/>
-<path d="M 109.431,88.012 A 82,82 0 0,1 185.520,196.732 L 160.941,188.256 A 56,56 0 0,0 108.977,114.009 Z" fill="#3178C6"/>
-<path d="M 184.540,199.421 A 82,82 0 0,1 121.436,250.892 L 117.176,225.243 A 56,56 0 0,0 160.271,190.092 Z" fill="#00c9c9"/>
-<path d="M 118.605,251.311 A 82,82 0 0,1 44.582,221.983 L 64.690,205.501 A 56,56 0 0,0 115.242,225.530 Z" fill="#F7DF1E"/>
-<path d="M 42.807,219.738 A 82,82 0 0,1 28.550,149.710 L 53.741,156.143 A 56,56 0 0,0 63.478,203.967 Z" fill="#E34C26"/>
-<path d="M 29.307,146.949 A 82,82 0 0,1 55.675,106.865 L 72.266,126.883 A 56,56 0 0,0 54.258,154.258 Z" fill="#563D7C"/>
-<path d="M 57.910,105.077 A 82,82 0 0,1 90.562,89.876 L 96.091,115.281 A 56,56 0 0,0 73.792,125.662 Z" fill="#3572A5"/>
-<path d="M 93.369,89.316 A 82,82 0 0,1 95.497,88.959 L 99.462,114.655 A 56,56 0 0,0 98.008,114.899 Z" fill="#00B4AB"/>
+<path d="M 109.431,88.012 A 82,82 0 0,1 185.524,196.723 L 160.943,188.250 A 56,56 0 0,0 108.977,114.009 Z" fill="#3178C6"/>
+<path d="M 184.544,199.412 A 82,82 0 0,1 121.451,250.889 L 117.186,225.241 A 56,56 0 0,0 160.274,190.086 Z" fill="#00c9c9"/>
+<path d="M 118.620,251.309 A 82,82 0 0,1 44.595,221.998 L 64.699,205.511 A 56,56 0 0,0 115.252,225.528 Z" fill="#F7DF1E"/>
+<path d="M 42.819,219.754 A 82,82 0 0,1 28.550,149.708 L 53.742,156.142 A 56,56 0 0,0 63.486,203.978 Z" fill="#E34C26"/>
+<path d="M 29.307,146.948 A 82,82 0 0,1 55.673,106.866 L 72.265,126.884 A 56,56 0 0,0 54.258,154.257 Z" fill="#563D7C"/>
+<path d="M 57.909,105.078 A 82,82 0 0,1 90.563,89.875 L 96.092,115.281 A 56,56 0 0,0 73.791,125.663 Z" fill="#3572A5"/>
+<path d="M 93.370,89.316 A 82,82 0 0,1 95.498,88.959 L 99.462,114.655 A 56,56 0 0,0 98.009,114.899 Z" fill="#00B4AB"/>
 <path d="M 100.759,88.320 A 82,82 0 0,1 106.569,88.012 L 107.023,114.009 A 56,56 0 0,0 103.055,114.219 Z" fill="#6E7681"/>
 <text x="108" y="158" text-anchor="middle" font-family="monospace" font-size="10" fill="#006e8a">TOP</text>
 <text x="108" y="180" text-anchor="middle" font-family="monospace" font-size="28" font-weight="bold" fill="#00e5ff">9</text>
@@ -29,12 +29,12 @@
 <circle cx="220" cy="108" r="5" fill="#F7DF1E"/>
 <text x="233" y="113" font-family="'Courier New', Courier, monospace" font-size="12" fill="#e0f7fa">JavaScript</text>
 <rect x="370" y="104" width="115" height="7" rx="3" fill="#0d2a33"/>
-<rect x="370" y="104" width="19.20" height="7" rx="3" fill="#F7DF1E"/>
+<rect x="370" y="104" width="19.19" height="7" rx="3" fill="#F7DF1E"/>
 <text x="493" y="113" font-family="monospace" font-size="11" fill="#F7DF1E">16.7%</text>
 <circle cx="220" cy="136" r="5" fill="#E34C26"/>
 <text x="233" y="141" font-family="'Courier New', Courier, monospace" font-size="12" fill="#e0f7fa">HTML</text>
 <rect x="370" y="132" width="115" height="7" rx="3" fill="#0d2a33"/>
-<rect x="370" y="132" width="17.14" height="7" rx="3" fill="#E34C26"/>
+<rect x="370" y="132" width="17.15" height="7" rx="3" fill="#E34C26"/>
 <text x="493" y="141" font-family="monospace" font-size="11" fill="#E34C26">14.9%</text>
 <circle cx="220" cy="164" r="5" fill="#563D7C"/>
 <text x="233" y="169" font-family="'Courier New', Courier, monospace" font-size="12" fill="#e0f7fa">CSS</text>
@@ -61,12 +61,12 @@
 <rect x="370" y="272" width="1.94" height="7" rx="3" fill="#6E7681"/>
 <text x="493" y="281" font-family="monospace" font-size="11" fill="#6E7681">1.7%</text>
 <rect x="215.00" y="302" width="88.63" height="5" fill="#3178C6"/>
-<rect x="303.63" y="302" width="49.58" height="5" fill="#00c9c9"/>
-<rect x="353.21" y="302" width="48.41" height="5" fill="#F7DF1E"/>
-<rect x="401.61" y="302" width="43.23" height="5" fill="#E34C26"/>
+<rect x="303.63" y="302" width="49.57" height="5" fill="#00c9c9"/>
+<rect x="353.20" y="302" width="48.40" height="5" fill="#F7DF1E"/>
+<rect x="401.60" y="302" width="43.24" height="5" fill="#E34C26"/>
 <rect x="444.85" y="302" width="29.02" height="5" fill="#563D7C"/>
 <rect x="473.86" y="302" width="22.05" height="5" fill="#3572A5"/>
-<rect x="495.91" y="302" width="2.83" height="5" fill="#00B4AB"/>
+<rect x="495.92" y="302" width="2.83" height="5" fill="#00B4AB"/>
 <rect x="498.74" y="302" width="1.37" height="5" fill="#F34B7D"/>
 <rect x="500.11" y="302" width="4.89" height="5" fill="#6E7681"/>
 <text x="215" y="323" font-family="monospace" font-size="9" fill="#004d5c">auto-updated · excludes forks &amp; markup</text>
